@@ -1,17 +1,28 @@
-### Hi, I'm Lorraine Marange 👋
-**Certified Caregiver, TEFL English Teacher & Aspiring Web Developer** | Lenasia South, Johannesburg, SA
+Hi, I'm Lorraine Marange 👋
+Founder & Owner of Mavis Cares and Nurses Agency | Web Developer | Certified Caregiver & TEFL Teacher
 
-- 🎓 **BYU-Pathway PC 101 | Student** -- building university & professional skills
-- 💼 **Career pivot**: Chose Software Development over Applied Health for global opportunities
-- ✅ **PC 101: A+** | After completing PC 101, I built & deployed this portfolio from scratch with HTML/CSS
-- ✅ **PC 102: A+** | Strengthened dev + problem-solving skills
-- 🔄 **PC 103: University Skills A+ + Introduction to Programming Certificate A+
-- 📚 **120hr TEFL Certified (TEFL Universal)** | Online English Teacher at Native Camp
-- 💡 **Now**: Learning JavaScript, responsive design, & collaboration
-- 🙏 I bring patience from caregiving + communication from TEFL into debugging code
+👩‍💼 Founder & Owner - Mavis Cares and Nurses Agency
+Running a live caregiving agency in South Africa.
+Built and manage our live website: maviscaresandnurses.co.za
+Built our own tools: Client Tracker, Nurses Dashboard, WhatsApp Quote Form
 
-**Portfolio**: [lorraine-lolo.github.io/LorraineNarange-Portfolio](https://lorraine-lolo.github.io/LorraineNarange-Portfolio)
----
-**Tech**: HTML | CSS | GitHub Pages | Learning JavaScript  
-**Teaching**: 120hr TEFL | ESL @ Native Camp | Cross-cultural Communication  
-**Care**: Certified Caregiver | Patient Support | Attention to Detail
+🎓 BYU-Pathway Worldwide | Bachelor of Software Development
+✅ PC 101: A | PC 102: A | PC 103: A
+✅ Introduction to Programming / Computer Programming: A
+✅ Programming with Functions: A
+✅ WDD 130 - Web Fundamentals: B+
+🔵 Next Term: Dynamic Web Fundamentals + Programming with Classes
+
+💼 What I've Built:
+✅ Mavis Cares & Nurses - Live website: maviscaresandnurses.co.za
+✅ VA-CLIENT-TRACKER-v2-Python - Client tracking system in Python
+✅ Mavis Cares Nurses Dashboard - Patient / staff tracking
+✅ Mavis Cares Quote Form - WhatsApp booking form
+✅ WDD 130 Rafting Website - White Water Rafting site built for WDD 130
+✅ Portfolio: lorraine-lolo.github.io
+
+💻 Tech: HTML | CSS | JavaScript | Python | GitHub Pages
+📚 Teaching: 120hr TEFL | ESL @ Native Camp
+❤️ Care: Certified Caregiver | Patient Support | Attention to Detail
+
+I bring patience from caregiving + communication from TEFL into building real business tools.
