@@ -6,7 +6,7 @@ Running a live caregiving agency in South Africa.
 Built and manage our live website: maviscaresandnurses.co.za
 Built our own tools: Client Tracker, Nurses Dashboard, WhatsApp Quote Form
 
-🎓 BYU-Pathway Worldwide | Bachelor of Software Development
+🎓 BYU-Pathway Worldwide | Bachelor of Software Development - In Progress
 ✅ PC 101: A | PC 102: A | PC 103: A
 ✅ Introduction to Programming / Computer Programming: A
 ✅ Programming with Functions: A
